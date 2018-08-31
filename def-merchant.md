@@ -52,8 +52,8 @@
 <tr>
 <td>m_type</td>
 <td>tinyint</td>
-<td>3</td>
-<td>商家类型(0餐饮 1超市 2水果)</td>
+<td>4</td>
+<td>商家类型(0快餐便当 1果蔬生鲜 2料理 3甜品饮品)</td>
 </tr>
 <tr>
 <td>m_address</td>
