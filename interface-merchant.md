@@ -754,7 +754,10 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMStatus?m_status=1
 "code":"200",
 "msg":"通过m_status查询成功",
 "time":1535717725707,
-"data":[{"m_id":"32ac0ea6-cf1b-4977-ab74-789f044b6d1a",
+"data":
+[
+{
+"m_id":"32ac0ea6-cf1b-4977-ab74-789f044b6d1a",
 "m_nationid":1,
 "m_provinceid":1,
 "m_cityid":1,
