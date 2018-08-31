@@ -139,6 +139,12 @@
 <td>255</td>
 <td>满减活动</td>
 </tr>
+<tr>
+<td>m_timedelivery</td>
+<td>tinyint</td>
+<td>2</td>
+<td>是否支持及时配送(0是 1否)</td>
+</tr>
 </table>
 <h3>sql</h3>
 <pre>
@@ -166,6 +172,7 @@ CREATE TABLE `merchant` (
   `m_sendprice` double(8,0) DEFAULT '2',
   `m_sale` int(255) DEFAULT '100',
   `m_redactivity` varchar(255) COLLATE utf8_bin DEFAULT '',
+  `m_timedelivery` tinyint(2) DEFAULT '0',
   PRIMARY KEY (`m_id`),
   KEY `m_nationid` (`m_nationid`),
   KEY `m_provinceid` (`m_provinceid`),
