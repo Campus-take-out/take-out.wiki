@@ -53,7 +53,7 @@ a# 数据库字段定义
 <td>e_imgurl</td>
 <td>varchar</td>
 <td>255</td>
-<td>c评价图片(数组)</td>
+<td>评价图片(数组)</td>
 </tr>
 </table>
 <h3>sql</h3>
