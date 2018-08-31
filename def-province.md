@@ -32,10 +32,10 @@ DROP TABLE IF EXISTS `province`;
 CREATE TABLE `province` (
   `p_id` int(10) NOT NULL AUTO_INCREMENT,
   `p_name` varchar(15) COLLATE utf8_bin NOT NULL DEFAULT '',
-  `p_nation_id` int(10) NOT NULL,
+  `p_nationid` int(10) NOT NULL,
   PRIMARY KEY (`p_id`),
-  KEY `p_nationid` (`p_nation_id`),
-  CONSTRAINT `p_nationid` FOREIGN KEY (`p_nation_id`) REFERENCES `nation` (`n_id`)
+  KEY `p_nationid` (`p_nationid`),
+  CONSTRAINT `p_nationid` FOREIGN KEY (`p_nationid`) REFERENCES `nation` (`n_id`)
 ) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8 COLLATE=utf8_bin;
 </pre>
 
