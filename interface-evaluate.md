@@ -1,6 +1,6 @@
-# 推荐接口文档
-<h2>推荐注册接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/addRecommend</h3>
+# 评价接口文档
+<h2>增加评价接口</h2>
+<h3>接口地址:http://pxyu.xin:8080/Campus take-out/addEvaluate</h3>
 <h3>Method:post</h3>
 <h3>入参</h3>
 <table>
@@ -11,51 +11,58 @@
 <td>备注</td>
 </tr>
 <tr>
-<td>r_mid</td>
+<td>e_mid</td>
 <td>string</td>
 <td>商家id</td>
 <td>必传</td>
 </tr>
 <tr>
-<td>m_begintime</td>
-<td>datetime</td>
-<td>推荐开始时间</td>
+<td>e_uid</td>
+<td>string</td>
+<td>用户id</td>
 <td>必传</td>
 </tr>
 <tr>
-<td>m_endtime</td>
-<td>datetime</td>
-<td>推荐结束时间</td>
-<td>必传</td>
-</tr>
-<tr>
-<td>r_url</td>
+<td>e_imgurl</td>
 <td>String</td>
-<td>推荐商家的url</td>
+<td>评价图片的url</td>
 <td>必传</td>
 </tr>
 <tr>
-<td>r_image</td>
+<td>e_comment</td>
 <td>String</td>
-<td>推荐图片</td>
+<td>评价内容</td>
 <td>必传</td>
 </tr>
 <tr>
-<td>r_content</td>
-<td>String</td>
-<td>推荐内容</td>
+<td>e_allrating/td>
+<td>double</td>
+<td>总评</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>e_foodrating</td>
+<td>double</td>
+<td>餐评</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>e_sendrating</td>
+<td>double</td>
+<td>配送评价</td>
 <td>必传</td>
 </tr>
 </table>
 <h3>入参示例</h3>
 <pre>
 {
-"r_mid":"f6f58a27-420c-4ae2-b808-76e3ff761c97",
-"r_begintime":"2018-08-11 08:51:03.0000",
-"r_endtime":"2018-08-11 08:51:03.0000",
-"r_url":"xx",
-"r_image":"xxxx",
-"r_content":"xxxxx"
+"e_mid":"5c90e806-de0d-4099-b524-0fa30d62f008",
+"e_uid":"318b124a-365b-4faa-a4d8-a5e77fde3951",
+"e_allrating":"3.0",
+"e_foodrating":"2.0",
+"e_sendrating":"4.0",
+"e_comment":"xxxxxx",
+"e_imgurl":"xxxxxxxxxx"
 }
 </pre>
 <h3>出参字段</h3>
@@ -95,11 +102,12 @@
 <pre>
 {
 "code":"200",
-"msg":"推荐注册成功",
+"msg":"评价成功",
 "time":1528777676503,
 "data":null
 }
 </pre>
+==================================================
 <h2>删除推荐接口</h2>
 <h3>接口地址:http://pxyu.xin:8080/Campus take-out/deleteRecommend</h3>
 <h3>Method:get</h3>
