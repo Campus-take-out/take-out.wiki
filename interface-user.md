@@ -86,8 +86,72 @@
 "data":null
 }
 </pre>
+<h2>删除用户接口</h2>
+<h3>接口地址:http://pxyu.xin:8080/Campus take-out/deleteUser</h3>
+<h3>Method:get</h3>
+<h3>入参字段</h3>
+<table>
+<tr>
+<td>字段</td>
+<td>类型</td>
+<td>含义</td>
+<td>备注</td>
+</tr>
+<tr>
+<td>u_id</td>
+<td>string</td>
+<td>用户id</td>
+<td>必传</td>
+</tr>
+</table>
+<h3>入参示例</h3>
+<pre>
+http://pxyu.xin:8080/Campus take-out/deleteUser?u_id=bf94fd37-76c9-41a6-a122-8cac9e887c12
+</pre>
+<h3>出参字段</h3>
+<table>
+<tr>
+<td>字段</td>
+<td>类型</td>
+<td>含义</td>
+<td>备注</td>
+</tr>
+<tr>
+<td>code</td>
+<td>string</td>
+<td>状态码</td>
+<td>200成功 400失败</td>
+</tr>
+<tr>
+<td>msg</td>
+<td>string</td>
+<td>状态信息</td>
+<td>无</td>
+</tr>
+<tr>
+<td>time</td>
+<td>long</td>
+<td>格林威治时间1970年01月01日00时00分00秒到现在的毫秒数</td>
+<td>无</td>
+</tr>
+<tr>
+<td>data</td>
+<td>jsonObject</td>
+<td>返回的数据</td>
+<td>无</td>
+</tr>
+</table>
+<h3>出参示例</h3>
+<pre>
+{
+"code":"200",
+"msg":"删除用户成功",
+"time":1528980478089,
+"data":null
+}
+</pre>
 <h2>编辑用户信息接口</h2>
-<h3>接口地址:http://address/ByHand/userUpdate</h3>
+<h3>接口地址:http://pxyu.xin:8080/Campus take-out/updateUser</h3>
 <h3>Method:post</h3>
 <h3>入参</h3>
 <table>
@@ -98,58 +162,51 @@
 <td>备注</td>
 </tr>
 <tr>
-<td>location_id</td>
+<td>u_id</td>
 <td>string</td>
 <td>用户id</td>
 <td>必传</td>
 </tr>
 <tr>
-<td>wechat</td>
+<td>u_name</td>
 <td>string</td>
-<td>用户微信号</td>
+<td>姓名</td>
 <td>必传</td>
 </tr>
 <tr>
-<td>qq</td>
-<td>string</td>
-<td>用户qq</td>
+<td>u_nationid</td>
+<td>int</td>
+<td>国家</td>
 <td>必传</td>
 </tr>
 <tr>
-<td>tel</td>
-<td>string</td>
-<td>用户电话号</td>
+<td>u_provinceid</td>
+<td>int</td>
+<td>省份</td>
 <td>必传</td>
 </tr>
 <tr>
-<td>ip</td>
-<td>string</td>
-<td>用户登录设备ip地址</td>
+<td>u_cityid</td>
+<td>int</td>
+<td>城市</td>
 <td>必传</td>
 </tr>
 <tr>
-<td>device</td>
+<td>u_address</td>
 <td>string</td>
-<td>用户使用的设备型号</td>
-<td>必传</td>
-</tr>
-<tr>
-<td>address</td>
-<td>string</td>
-<td>用户地址</td>
+<td>地址</td>
 <td>必传</td>
 </tr>
 </table>
 <h3>入参示例</h3>
 <pre>
 {
-	"location_id":"o-1EY4-QLLANLUqJxW7ZPxVTWw6g",
-	"wechat":"dhf_2022yiee",
-	"qq":"56438912",
-	"tel":"18867453321",
-	"ip":"34.234.123.122",
-	"device":"iphone",
-        "address":"xxxx"
+   "u_id":"60323ddf-50ef-4168-8772-1a10ff52a213",
+   "u_name":"xx",
+   "u_nationid":"1",
+   "u_provinceid":"1",
+   "u_cityid":"1",
+   "u_address":"xxxxxxxxxxxxxxxxxxxxxxxxxxxx"
 }
 </pre>
 <h3>出参字段</h3>
@@ -194,6 +251,7 @@
 "data":null
 }
 </pre>
+==================================
 <h2>编辑用户地址信息接口</h2>
 <h3>接口地址:http://address/ByHand/userUpdateAddress</h3>
 <h3>Method:get</h3>
@@ -590,70 +648,6 @@ http://address/ByHand/userByLocationId?location_id=o-1EY4-QLLANLUqJxW7ZPxVTWw6g
 "create_time":"2018-06-11 18:39:31.0"
 }
 ]
-}
-</pre>
-<h2>删除用户接口</h2>
-<h3>接口地址:http://address/ByHand/userDelete</h3>
-<h3>Method:get</h3>
-<h3>入参字段</h3>
-<table>
-<tr>
-<td>字段</td>
-<td>类型</td>
-<td>含义</td>
-<td>备注</td>
-</tr>
-<tr>
-<td>location_id</td>
-<td>string</td>
-<td>用户id</td>
-<td>必传</td>
-</tr>
-</table>
-<h3>入参示例</h3>
-<pre>
-http://address/ByHand/userDelete?location_id=o-1EY46w2XTrqCpzuQI11vNXwq4A
-</pre>
-<h3>出参字段</h3>
-<table>
-<tr>
-<td>字段</td>
-<td>类型</td>
-<td>含义</td>
-<td>备注</td>
-</tr>
-<tr>
-<td>code</td>
-<td>string</td>
-<td>状态码</td>
-<td>200成功 400失败</td>
-</tr>
-<tr>
-<td>msg</td>
-<td>string</td>
-<td>状态信息</td>
-<td>无</td>
-</tr>
-<tr>
-<td>time</td>
-<td>long</td>
-<td>格林威治时间1970年01月01日00时00分00秒到现在的毫秒数</td>
-<td>无</td>
-</tr>
-<tr>
-<td>data</td>
-<td>jsonObject</td>
-<td>返回的数据</td>
-<td>无</td>
-</tr>
-</table>
-<h3>出参示例</h3>
-<pre>
-{
-"code":"200",
-"msg":"删除用户成功",
-"time":1528980478089,
-"data":null
 }
 </pre>
 <h2>用户是否存在接口</h2>
