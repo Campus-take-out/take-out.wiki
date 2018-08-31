@@ -1,6 +1,6 @@
-# 推荐接口文档
-<h2>推荐注册接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/addRecommend</h3>
+# 食物接口文档
+<h2>增加食物接口</h2>
+<h3>接口地址:http://pxyu.xin:8080/Campus take-out/addFood</h3>
 <h3>Method:post</h3>
 <h3>入参</h3>
 <table>
@@ -11,51 +11,72 @@
 <td>备注</td>
 </tr>
 <tr>
-<td>r_mid</td>
+<td>f_ftid</td>
+<td>string</td>
+<td>菜品分类id</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>f_mid</td>
 <td>string</td>
 <td>商家id</td>
 <td>必传</td>
 </tr>
 <tr>
-<td>m_begintime</td>
-<td>datetime</td>
-<td>推荐开始时间</td>
-<td>必传</td>
-</tr>
-<tr>
-<td>m_endtime</td>
-<td>datetime</td>
-<td>推荐结束时间</td>
-<td>必传</td>
-</tr>
-<tr>
-<td>r_url</td>
+<td>f_name</td>
 <td>String</td>
-<td>推荐商家的url</td>
+<td>菜品名称</td>
 <td>必传</td>
 </tr>
 <tr>
-<td>r_image</td>
+<td>f_avatarurl</td>
 <td>String</td>
-<td>推荐图片</td>
+<td>菜品图片url</td>
 <td>必传</td>
 </tr>
 <tr>
-<td>r_content</td>
+<td>f_price</td>
+<td>double</td>
+<td>菜品单价</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>f_dprice</td>
+<td>double</td>
+<td>菜品折后价</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>f_ischara</td>
+<td>int</td>
+<td>菜品特色标记</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>f_status</td>
+<td>int</td>
+<td>菜品状态</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>f_description</td>
 <td>String</td>
-<td>推荐内容</td>
+<td>菜品描述</td>
 <td>必传</td>
 </tr>
 </table>
 <h3>入参示例</h3>
 <pre>
 {
-"r_mid":"f6f58a27-420c-4ae2-b808-76e3ff761c97",
-"r_begintime":"2018-08-11 08:51:03.0000",
-"r_endtime":"2018-08-11 08:51:03.0000",
-"r_url":"xx",
-"r_image":"xxxx",
-"r_content":"xxxxx"
+"f_ftid":"5c90e806-de0d-4099-b524-0fa30d62f001",
+"f_mid":"5c90e806-de0d-4099-b524-0fa30d62f008",
+"f_name":"xx",
+"f_avatarurl":"xxxxxxxxxxx",
+"f_price":"2.1111",
+"f_dprice":"3.22",
+"f_ischara":"0",
+"f_status":"0",
+"f_description":"xxxxxxx"
 }
 </pre>
 <h3>出参字段</h3>
@@ -95,13 +116,13 @@
 <pre>
 {
 "code":"200",
-"msg":"推荐注册成功",
+"msg":"食物增加成功",
 "time":1528777676503,
 "data":null
 }
 </pre>
-<h2>删除推荐接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/deleteRecommend</h3>
+<h2>删除食物接口</h2>
+<h3>接口地址:http://pxyu.xin:8080/Campus take-out/deleteFood</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -112,15 +133,15 @@
 <td>备注</td>
 </tr>
 <tr>
-<td>r_id</td>
+<td>f_id</td>
 <td>string</td>
-<td>推荐id</td>
+<td>食物id</td>
 <td>必传</td>
 </tr>
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/deleteRecommend?r_id=ff19a421-b6b5-47c7-b0af-f05a08ce8faa
+http://pxyu.xin:8080/Campus take-out/deleteFood?f_id=db2667e8-1009-4a3e-b3a7-2a1e8ff0873c
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -159,11 +180,19 @@ http://pxyu.xin:8080/Campus take-out/deleteRecommend?r_id=ff19a421-b6b5-47c7-b0a
 <pre>
 {
 "code":"200",
-"msg":"删除推荐成功",
+"msg":"删除食物成功",
 "time":1528980478089,
 "data":null
 }
 </pre>
+
+
+
+
+
+
+
+
 <h2>通r_id获取推荐信息接口</h2>
 <h3>接口地址:http://pxyu.xin:8080/Campus take-out/getRecommendByRID</h3>
 <h3>Method:get</h3>
