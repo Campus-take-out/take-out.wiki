@@ -279,7 +279,7 @@ http://pxyu.xin:8080/Campus take-out/getRecommendByRID?r_id=271918cc-8ca4-49ea-9
 }
 }
 </pre>
-<h2>获取所有推荐信息接口/h2>
+<h2>获取所有推荐信息接口</h2>
 <h3>接口地址:http://pxyu.xin:8080/Campus take-out/getAllRecommend</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
