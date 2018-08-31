@@ -1,6 +1,6 @@
 # 用户接口文档
 <h2>生成新用户接口</h2>
-<h3>接口地址:http://address/ByHand/newUser</h3>
+<h3>接口地址:http://pxyu.xin:8080/Campus take-out/addUser</h3>
 <h3>Method:post</h3>
 <h3>入参</h3>
 <table>
@@ -11,43 +11,25 @@
 <td>备注</td>
 </tr>
 <tr>
-<td>location_id</td>
+<td>u_loginid</td>
 <td>string</td>
-<td>用户id</td>
+<td>联系方式</td>
 <td>必传</td>
 </tr>
 <tr>
-<td>username</td>
+<td>u_nickname</td>
 <td>string</td>
 <td>用户昵称</td>
 <td>必传</td>
 </tr>
 <tr>
-<td>sex</td>
+<td>u_sex</td>
 <td>Integer</td>
-<td>性别(0未知 1男 2女)</td>
+<td>性别(0男 1女)</td>
 <td>必传</td>
 </tr>
 <tr>
-<td>address</td>
-<td>string</td>
-<td>用户地址</td>
-<td>必传</td>
-</tr>
-<tr>
-<td>ip</td>
-<td>string</td>
-<td>用户登录设备ip地址</td>
-<td>必传</td>
-</tr>
-<tr>
-<td>device</td>
-<td>string</td>
-<td>用户使用的设备型号</td>
-<td>必传</td>
-</tr>
-<tr>
-<td>avatarUrl</td>
+<td>u_avatarUrl</td>
 <td>string</td>
 <td>用户头像url</td>
 <td>必传</td>
@@ -56,13 +38,10 @@
 <h3>入参示例</h3>
 <pre>
 {
-	"location_id":"o-1EY4-QLLANLUqJxW7ZPxVTWw6g",
-	"username":"阿峰",
-	"sex":"1",
-	"address":"哈尔滨南岗区学府路",
-	"ip":"34.234.123.122",
-	"device":"iphone",
-	"avatarUrl":"https://wx.qlogo.cn/mmopen/vi_32/Q0j4TwGTfTLSf9eVs6Qp5SkeeibperoiawRdWqGFiblh9oIb8EXRP6vyJexcdlqDCIkM9VkkpiaajKpFDwoUuHqDhQ/132"
+   "u_loginid":"18846079441",
+   "u_nickname":"xxxx",
+   "u_sex":"0",
+   "u_avatarurl":"xxxxxxxxxxxxxxxxxxxxxxxxxxxx"
 }
 </pre>
 <h3>出参字段</h3>
