@@ -1,6 +1,6 @@
 # 图片上传接口
 ### 商家图片上传接口
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/fileUploadMerchant</h3>
+<h3>接口地址:http://address/Campus take-out/fileUploadMerchant</h3>
 <h3>Method:post</h3>
 <h3>出参字段</h3>
 <table>
@@ -81,7 +81,7 @@
 {
 "i_id":0,
 "i_path":"/root/apache-tomcat-8.0.52/webapps/uploads/merchant/8cb39fd9-2e2d-4162-8da1-0ae670af5b62.png",
-"i_url":"http://pxyu.xin:8080/uploads/merchant/8cb39fd9-2e2d-4162-8da1-0ae670af5b62.png",
+"i_url":"http://address/uploads/merchant/8cb39fd9-2e2d-4162-8da1-0ae670af5b62.png",
 "i_filename":"8cb39fd9-2e2d-4162-8da1-0ae670af5b62.png",
 "i_uploadtime":"2018-09-01 09:58:12",
 "i_priority":0
@@ -90,7 +90,7 @@
 </pre>
 
 <h3> 评价图片上传接口</h3>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/fileUploadEvaluate</h3>
+<h3>接口地址:http://address/Campus take-out/fileUploadEvaluate</h3>
 <h3>Method:post</h3>
 <h3>出参字段</h3>
 <table>
@@ -171,7 +171,7 @@
 {
 "i_id":0,
 "i_path":"/root/apache-tomcat-8.0.52/webapps/uploads/evaluate/8cb39fd9-2e2d-4162-8da1-0ae670af5b62.png",
-"i_url":"http://pxyu.xin:8080/uploads/evaluate/8cb39fd9-2e2d-4162-8da1-0ae670af5b62.png",
+"i_url":"http://address/uploads/evaluate/8cb39fd9-2e2d-4162-8da1-0ae670af5b62.png",
 "i_filename":"8cb39fd9-2e2d-4162-8da1-0ae670af5b62.png",
 "i_uploadtime":"2018-09-01 09:58:12",
 "i_priority":0
@@ -179,7 +179,7 @@
 }
 </pre>
 <h3>食物图片上传接口</h3>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/fileUploadFood</h3>
+<h3>接口地址:http://address/Campus take-out/fileUploadFood</h3>
 <h3>Method:post</h3>
 <h3>出参字段</h3>
 <table>
@@ -260,7 +260,7 @@
 {
 "i_id":0,
 "i_path":"/root/apache-tomcat-8.0.52/webapps/uploads/food/8cb39fd9-2e2d-4162-8da1-0ae670af5b62.png",
-"i_url":"http://pxyu.xin:8080/uploads/food/8cb39fd9-2e2d-4162-8da1-0ae670af5b62.png",
+"i_url":"http://address/uploads/food/8cb39fd9-2e2d-4162-8da1-0ae670af5b62.png",
 "i_filename":"8cb39fd9-2e2d-4162-8da1-0ae670af5b62.png",
 "i_uploadtime":"2018-09-01 09:58:12",
 "i_priority":0
