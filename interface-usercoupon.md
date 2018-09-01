@@ -1,6 +1,6 @@
 # 用户优惠券接口文档
 <h2>用户优惠券增加接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/addUserCoupon</h3>
+<h3>接口地址:http://address/Campus take-out/addUserCoupon</h3>
 <h3>Method:post</h3>
 <h3>入参</h3>
 <table>
@@ -80,7 +80,7 @@
 }
 </pre>
 <h2>删除用户优惠券接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/deleteUserCoupon</h3>
+<h3>接口地址:http://address/Campus take-out/deleteUserCoupon</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -99,7 +99,7 @@
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/deleteUserCoupon?uc_id=492330e5-aaa6-4662-aa45-8cb16b3ffb68
+http://address/Campus take-out/deleteUserCoupon?uc_id=492330e5-aaa6-4662-aa45-8cb16b3ffb68
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -144,7 +144,7 @@ http://pxyu.xin:8080/Campus take-out/deleteUserCoupon?uc_id=492330e5-aaa6-4662-a
 }
 </pre>
 <h2>编辑优惠券信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/updateUserCoupon</h3>
+<h3>接口地址:http://address/Campus take-out/updateUserCoupon</h3>
 <h3>Method:post</h3>
 <h3>入参</h3>
 <table>
@@ -217,7 +217,7 @@ http://pxyu.xin:8080/Campus take-out/deleteUserCoupon?uc_id=492330e5-aaa6-4662-a
 }
 </pre>
 <h2>通过uc_id获取商家信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/getUserCouponByUCID</h3>
+<h3>接口地址:http://address/Campus take-out/getUserCouponByUCID</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -236,7 +236,7 @@ http://pxyu.xin:8080/Campus take-out/deleteUserCoupon?uc_id=492330e5-aaa6-4662-a
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/getUserCouponByUCID?uc_id=eeb61762-b3a3-40b5-b761-3591d2455617
+http://address/Campus take-out/getUserCouponByUCID?uc_id=eeb61762-b3a3-40b5-b761-3591d2455617
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -311,7 +311,7 @@ http://pxyu.xin:8080/Campus take-out/getUserCouponByUCID?uc_id=eeb61762-b3a3-40b
 }
 </pre>
 <h2>通过uc_cpid获取商家信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/getUserCouponByCPID</h3>
+<h3>接口地址:http://address/Campus take-out/getUserCouponByCPID</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -330,7 +330,7 @@ http://pxyu.xin:8080/Campus take-out/getUserCouponByUCID?uc_id=eeb61762-b3a3-40b
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/getUserCouponByCPID?uc_cpid=ea7aed1b-339b-4199-8bde-62c54713800e
+http://address/Campus take-out/getUserCouponByCPID?uc_cpid=ea7aed1b-339b-4199-8bde-62c54713800e
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -414,7 +414,7 @@ http://pxyu.xin:8080/Campus take-out/getUserCouponByCPID?uc_cpid=ea7aed1b-339b-4
 }
 </pre>
 <h2>通过uc_uid获取商家信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/getUserCouponByUID</h3>
+<h3>接口地址:http://address/Campus take-out/getUserCouponByUID</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -433,7 +433,7 @@ http://pxyu.xin:8080/Campus take-out/getUserCouponByCPID?uc_cpid=ea7aed1b-339b-4
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/getUserCouponByUID?uc_uid=318b124a-365b-4faa-a4d8-a5e77fde3951
+http://address/Campus take-out/getUserCouponByUID?uc_uid=318b124a-365b-4faa-a4d8-a5e77fde3951
 </pre>
 <h3>出参字段</h3>
 <table>
