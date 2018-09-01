@@ -1,6 +1,6 @@
 # 评价接口文档
 <h2>增加评价接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/addEvaluate</h3>
+<h3>接口地址:http://address/Campus take-out/addEvaluate</h3>
 <h3>Method:post</h3>
 <h3>入参</h3>
 <table>
@@ -108,7 +108,7 @@
 }
 </pre>
 <h2>删除评价接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/deleteEvaluate</h3>
+<h3>接口地址:http://address/Campus take-out/deleteEvaluate</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -127,7 +127,7 @@
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/deleteEvaluate?e_id=846b9952-9aba-4fbd-850a-463f236afbe2
+http://address/Campus take-out/deleteEvaluate?e_id=846b9952-9aba-4fbd-850a-463f236afbe2
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -172,7 +172,7 @@ http://pxyu.xin:8080/Campus take-out/deleteEvaluate?e_id=846b9952-9aba-4fbd-850a
 }
 </pre>
 <h2>通过e_id获取推荐信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/getEvaluateByEID</h3>
+<h3>接口地址:http://address/Campus take-out/getEvaluateByEID</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -191,7 +191,7 @@ http://pxyu.xin:8080/Campus take-out/deleteEvaluate?e_id=846b9952-9aba-4fbd-850a
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/getEvaluateByEID?e_id=dd105d5c-9dd8-4b9b-baae-e35e28e6c306
+http://address/Campus take-out/getEvaluateByEID?e_id=dd105d5c-9dd8-4b9b-baae-e35e28e6c306
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -293,7 +293,7 @@ http://pxyu.xin:8080/Campus take-out/getEvaluateByEID?e_id=dd105d5c-9dd8-4b9b-ba
 }
 </pre>
 <h2>通过e_mid获取推荐信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/getEvaluateByEMID</h3>
+<h3>接口地址:http://address/Campus take-out/getEvaluateByEMID</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -312,7 +312,7 @@ http://pxyu.xin:8080/Campus take-out/getEvaluateByEID?e_id=dd105d5c-9dd8-4b9b-ba
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/getEvaluateByEMID?e_mid=5c90e806-de0d-4099-b524-0fa30d62f008
+http://address/Campus take-out/getEvaluateByEMID?e_mid=5c90e806-de0d-4099-b524-0fa30d62f008
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -427,7 +427,7 @@ e_id":"dd105d5c-9dd8-4b9b-baae-e35e28e6c306",
 }
 </pre>
 <h2>通过e_uid获取推荐信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/getEvaluateByEUID</h3>
+<h3>接口地址:http://address/Campus take-out/getEvaluateByEUID</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -446,7 +446,7 @@ e_id":"dd105d5c-9dd8-4b9b-baae-e35e28e6c306",
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/getEvaluateByEUID?e_uid=318b124a-365b-4faa-a4d8-a5e77fde3951
+http://address/Campus take-out/getEvaluateByEUID?e_uid=318b124a-365b-4faa-a4d8-a5e77fde3951
 </pre>
 <h3>出参字段</h3>
 <table>
