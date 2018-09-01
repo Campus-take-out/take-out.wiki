@@ -1,6 +1,6 @@
 # 优惠券接口文档
 <h2>优惠券注册接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/addCoupon</h3>
+<h3>接口地址:http://address/Campus take-out/addCoupon</h3>
 <h3>Method:post</h3>
 <h3>入参</h3>
 <table>
@@ -94,7 +94,7 @@
 }
 </pre>
 <h2>删除优惠券接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/deleteCoupon</h3>
+<h3>接口地址:http://address/Campus take-out/deleteCoupon</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -113,7 +113,7 @@
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/deleteCoupon?cp_id=492330e5-aaa6-4662-aa45-8cb16b3ffb68
+http://address/Campus take-out/deleteCoupon?cp_id=492330e5-aaa6-4662-aa45-8cb16b3ffb68
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -158,7 +158,7 @@ http://pxyu.xin:8080/Campus take-out/deleteCoupon?cp_id=492330e5-aaa6-4662-aa45-
 }
 </pre>
 <h2>编辑优惠券信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/updateCoupon</h3>
+<h3>接口地址:http://address/Campus take-out/updateCoupon</h3>
 <h3>Method:post</h3>
 <h3>入参</h3>
 <table>
@@ -231,7 +231,7 @@ http://pxyu.xin:8080/Campus take-out/deleteCoupon?cp_id=492330e5-aaa6-4662-aa45-
 }
 </pre>
 <h2>通过cp_mid获取商家信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/getCouponByMID</h3>
+<h3>接口地址:http://address/Campus take-out/getCouponByMID</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -250,7 +250,7 @@ http://pxyu.xin:8080/Campus take-out/deleteCoupon?cp_id=492330e5-aaa6-4662-aa45-
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/getCouponByMID?cp_mid=5c90e806-de0d-4099-b524-0fa30d62f008
+http://address/Campus take-out/getCouponByMID?cp_mid=5c90e806-de0d-4099-b524-0fa30d62f008
 </pre>
 <h3>出参字段</h3>
 <table>
