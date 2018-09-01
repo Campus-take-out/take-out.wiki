@@ -278,12 +278,19 @@ http://pxyu.xin:8080/Campus take-out/deleteMerchant?m_id=aba2ece0-6608-4b30-b60b
 <td>商家状态</td>
 <td>必传</td>
 </tr>
+<tr>
+<td>m_notice</td>
+<td>string</td>
+<td>商家公告</td>
+<td>必传</td>
+</tr>
 </table>
 <h3>入参示例</h3>
 <pre>
 {
   "m_status":"1",
-  "m_id":"32ac0ea6-cf1b-4977-ab74-789f044b6d1a"
+  "m_id":"f6f58a27-420c-4ae2-b808-76e3ff761c97",
+  "m_notice":"XXXXXXXXXX"
 }
 </pre>
 <h3>出参字段</h3>
