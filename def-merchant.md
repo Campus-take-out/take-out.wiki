@@ -145,6 +145,24 @@
 <td>2</td>
 <td>是否支持及时配送(0是 1否)</td>
 </tr>
+<tr>
+<td>m_notice</td>
+<td>varchar</td>
+<td>255</td>
+<td>商家公告</td>
+</tr>
+<tr>
+<td>m_foodrating</td>
+<td>double</td>
+<td>18</td>
+<td>食物总评</td>
+</tr>
+<tr>
+<td>m_sendrating</td>
+<td>double</td>
+<td>18</td>
+<td>配送总评</td>
+</tr>
 </table>
 <h3>sql</h3>
 <pre>
@@ -157,22 +175,25 @@ CREATE TABLE `merchant` (
   `m_name` varchar(10) COLLATE utf8_bin NOT NULL DEFAULT '',
   `m_avatarurl` varchar(100) COLLATE utf8_bin NOT NULL DEFAULT '',
   `m_description` varchar(255) COLLATE utf8_bin NOT NULL DEFAULT '',
-  `m_type` tinyint(3) DEFAULT '0',
+  `m_type` tinyint(4) DEFAULT '0',
   `m_address` varchar(100) COLLATE utf8_bin DEFAULT '',
-  `m_lon` double(8,0) DEFAULT '0',
-  `m_lat` double(8,0) DEFAULT '0',
+  `m_lon` double(28,0) DEFAULT '0',
+  `m_lat` double(28,0) DEFAULT '0',
   `m_tel` varchar(20) COLLATE utf8_bin NOT NULL DEFAULT '',
-  `m_evaluate` double(8,0) DEFAULT '0',
+  `m_evaluate` double(28,0) DEFAULT '0',
   `m_rank` tinyint(3) DEFAULT '0',
   `m_begintime` datetime(4) DEFAULT NULL,
   `m_endtime` datetime(4) DEFAULT NULL,
   `m_status` tinyint(2) DEFAULT '0',
   `m_avatime` int(11) DEFAULT '60',
-  `m_price` double(8,0) DEFAULT '20',
-  `m_sendprice` double(8,0) DEFAULT '2',
+  `m_price` double(28,0) DEFAULT '20',
+  `m_sendprice` double(28,0) DEFAULT '2',
   `m_sale` int(255) DEFAULT '100',
   `m_redactivity` varchar(255) COLLATE utf8_bin DEFAULT '',
   `m_timedelivery` tinyint(2) DEFAULT '0',
+  `m_notice` varchar(255) COLLATE utf8_bin DEFAULT '',
+  `m_foodrating` double(18,0) DEFAULT '0',
+  `m_sendrating` double(18,0) DEFAULT '0',
   PRIMARY KEY (`m_id`),
   KEY `m_nationid` (`m_nationid`),
   KEY `m_provinceid` (`m_provinceid`),
@@ -181,7 +202,6 @@ CREATE TABLE `merchant` (
   CONSTRAINT `m_nationid` FOREIGN KEY (`m_nationid`) REFERENCES `nation` (`n_id`),
   CONSTRAINT `m_provinceid` FOREIGN KEY (`m_provinceid`) REFERENCES `province` (`p_id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_bin;
-
 </pre>
 
 
