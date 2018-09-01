@@ -1,6 +1,6 @@
 # 食物接口文档
 <h2>增加食物接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/addFood</h3>
+<h3>接口地址:http://address/Campus take-out/addFood</h3>
 <h3>Method:post</h3>
 <h3>入参</h3>
 <table>
@@ -122,7 +122,7 @@
 }
 </pre>
 <h2>删除食物接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/deleteFood</h3>
+<h3>接口地址:http://address/Campus take-out/deleteFood</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -141,7 +141,7 @@
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/deleteFood?f_id=db2667e8-1009-4a3e-b3a7-2a1e8ff0873c
+http://address/Campus take-out/deleteFood?f_id=db2667e8-1009-4a3e-b3a7-2a1e8ff0873c
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -186,7 +186,7 @@ http://pxyu.xin:8080/Campus take-out/deleteFood?f_id=db2667e8-1009-4a3e-b3a7-2a1
 }
 </pre>
 <h2>编辑食物接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/updateFood</h3>
+<h3>接口地址:http://address/Campus take-out/updateFood</h3>
 <h3>Method:post</h3>
 <h3>入参</h3>
 <table>
@@ -294,7 +294,7 @@ http://pxyu.xin:8080/Campus take-out/deleteFood?f_id=db2667e8-1009-4a3e-b3a7-2a1
 }
 </pre>
 <h2>通过f_id获取食物信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/getFoodByFID</h3>
+<h3>接口地址:http://address/Campus take-out/getFoodByFID</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -313,7 +313,7 @@ http://pxyu.xin:8080/Campus take-out/deleteFood?f_id=db2667e8-1009-4a3e-b3a7-2a1
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/getFoodByFID?f_id=f92b02c0-66c3-4f68-aed2-8fbfc4758416
+http://address/Campus take-out/getFoodByFID?f_id=f92b02c0-66c3-4f68-aed2-8fbfc4758416
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -437,7 +437,7 @@ http://pxyu.xin:8080/Campus take-out/getFoodByFID?f_id=f92b02c0-66c3-4f68-aed2-8
 }
 </pre>
 <h2>通过f_mid获取食物信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/getFoodByFMID</h3>
+<h3>接口地址:http://address/Campus take-out/getFoodByFMID</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -456,7 +456,7 @@ http://pxyu.xin:8080/Campus take-out/getFoodByFID?f_id=f92b02c0-66c3-4f68-aed2-8
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/getFoodByFMID?f_mid=5c90e806-de0d-4099-b524-0fa30d62f008
+http://address/Campus take-out/getFoodByFMID?f_mid=5c90e806-de0d-4099-b524-0fa30d62f008
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -580,7 +580,7 @@ http://pxyu.xin:8080/Campus take-out/getFoodByFMID?f_mid=5c90e806-de0d-4099-b524
 }
 </pre>
 <h2>通过f_ftid获取食物信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/getFoodByFTID</h3>
+<h3>接口地址:http://address/Campus take-out/getFoodByFTID</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -599,7 +599,7 @@ http://pxyu.xin:8080/Campus take-out/getFoodByFMID?f_mid=5c90e806-de0d-4099-b524
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/getFoodByFTID?f_ftid=5c90e806-de0d-4099-b524-0fa30d62f001
+http://address/Campus take-out/getFoodByFTID?f_ftid=5c90e806-de0d-4099-b524-0fa30d62f001
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -723,7 +723,7 @@ http://pxyu.xin:8080/Campus take-out/getFoodByFTID?f_ftid=5c90e806-de0d-4099-b52
 }
 </pre>
 <h2>通过f_chara获取食物信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/getFoodByChara</h3>
+<h3>接口地址:http://address/Campus take-out/getFoodByChara</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -742,7 +742,7 @@ http://pxyu.xin:8080/Campus take-out/getFoodByFTID?f_ftid=5c90e806-de0d-4099-b52
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/getFoodByChara?f_chara=0
+http://address/Campus take-out/getFoodByChara?f_chara=0
 </pre>
 <h3>出参字段</h3>
 <table>
