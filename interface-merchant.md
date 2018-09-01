@@ -1,6 +1,6 @@
 # 商家接口文档
 <h2>商家注册接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/addMerchant</h3>
+<h3>接口地址:http://address/Campus take-out/addMerchant</h3>
 <h3>Method:post</h3>
 <h3>入参</h3>
 <table>
@@ -192,7 +192,7 @@
 }
 </pre>
 <h2>删除商家接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/deleteMerchant</h3>
+<h3>接口地址:http://address/Campus take-out/deleteMerchant</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -211,7 +211,7 @@
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/deleteMerchant?m_id=aba2ece0-6608-4b30-b60b-6fd04418ad7f
+http://address/Campus take-out/deleteMerchant?m_id=aba2ece0-6608-4b30-b60b-6fd04418ad7f
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -256,7 +256,7 @@ http://pxyu.xin:8080/Campus take-out/deleteMerchant?m_id=aba2ece0-6608-4b30-b60b
 }
 </pre>
 <h2>编辑商家信息(m_status)接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/updateMerchant</h3>
+<h3>接口地址:http://address/Campus take-out/updateMerchant</h3>
 <h3>Method:post</h3>
 <h3>入参</h3>
 <table>
@@ -336,7 +336,7 @@ http://pxyu.xin:8080/Campus take-out/deleteMerchant?m_id=aba2ece0-6608-4b30-b60b
 }
 </pre>
 <h2>通过m_id获取商家信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/getMerchantByMID</h3>
+<h3>接口地址:http://address/Campus take-out/getMerchantByMID</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -355,7 +355,7 @@ http://pxyu.xin:8080/Campus take-out/deleteMerchant?m_id=aba2ece0-6608-4b30-b60b
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/getMerchantByMID?m_id=32ac0ea6-cf1b-4977-ab74-789f044b6d1a
+http://address/Campus take-out/getMerchantByMID?m_id=32ac0ea6-cf1b-4977-ab74-789f044b6d1a
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -584,7 +584,7 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMID?m_id=32ac0ea6-cf1b-4977-ab
 }
 </pre>
 <h2>通过m_status获取商家信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/getMerchantByMStatus</h3>
+<h3>接口地址:http://address/Campus take-out/getMerchantByMStatus</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -603,7 +603,7 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMID?m_id=32ac0ea6-cf1b-4977-ab
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/getMerchantByMStatus?m_status=1
+http://address/Campus take-out/getMerchantByMStatus?m_status=1
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -835,7 +835,7 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMStatus?m_status=1
 }
 </pre>
 <h2>通过m_type获取商家信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/getMerchantByMType</h3>
+<h3>接口地址:http://address/Campus take-out/getMerchantByMType</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -854,7 +854,7 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMStatus?m_status=1
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/getMerchantByMType?m_type=2
+http://address/Campus take-out/getMerchantByMType?m_type=2
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -1082,7 +1082,7 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMType?m_type=2
 </pre>
 <h2>按照m_evaluate降序获取商家信息接口</h2>
 <h3>
-接口地址:http://pxyu.xin:8080/Campus take-out/getMerchantByMEvaluate
+接口地址:http://address/Campus take-out/getMerchantByMEvaluate
 </h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
@@ -1102,7 +1102,7 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMType?m_type=2
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/getMerchantByMEvaluate
+http://address/Campus take-out/getMerchantByMEvaluate
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -1360,7 +1360,7 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMEvaluate
 </pre>
 <h2>按照m_sale降序获取商家信息接口</h2>
 <h3>
-接口地址:http://pxyu.xin:8080/Campus take-out/getMerchantByMSale</h3>
+接口地址:http://address/Campus take-out/getMerchantByMSale</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -1379,7 +1379,7 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMEvaluate
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/getMerchantByMSale
+http://address/Campus take-out/getMerchantByMSale
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -1637,7 +1637,7 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMSale
 </pre>
 <h2>按照m_price升序获取商家信息接口</h2>
 <h3>
-接口地址:http://pxyu.xin:8080/Campus take-out/getMerchantByMPrice
+接口地址:http://address/Campus take-out/getMerchantByMPrice
 </h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
@@ -1657,7 +1657,7 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMSale
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/getMerchantByMPrice
+http://address/Campus take-out/getMerchantByMPrice
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -1916,7 +1916,7 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMPrice
 </pre>
 <h2>按照m_sendprice升序获取商家信息接口</h2>
 <h3>
-接口地址:http://pxyu.xin:8080/Campus take-out/getMerchantByMSendPrice
+接口地址:http://address/Campus take-out/getMerchantByMSendPrice
 </h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
@@ -1936,7 +1936,7 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMPrice
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/getMerchantByMSendPrice</pre>
+http://address/Campus take-out/getMerchantByMSendPrice</pre>
 <h3>出参字段</h3>
 <table>
 <tr>
@@ -2194,7 +2194,7 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMSendPrice</pre>
 </pre>
 <h2>获取推荐的商家信息接口</h2>
 <h3>
-接口地址:http://pxyu.xin:8080/Campus take-out/getMerchantByMRecommend</h3>
+接口地址:http://address/Campus take-out/getMerchantByMRecommend</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -2213,7 +2213,7 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMSendPrice</pre>
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/getMerchantByMRecommend
+http://address/Campus take-out/getMerchantByMRecommend
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -2472,7 +2472,7 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMRecommend
 </pre>
 <h2>获取所有的商家信息接口</h2>
 <h3>
-接口地址:http://pxyu.xin:8080/Campus take-out/getAllMerchant</h3>
+接口地址:http://address/Campus take-out/getAllMerchant</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -2491,7 +2491,7 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMRecommend
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/getAllMerchant
+http://address/Campus take-out/getAllMerchant
 </pre>
 <h3>出参字段</h3>
 <table>
