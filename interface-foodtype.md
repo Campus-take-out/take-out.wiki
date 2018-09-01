@@ -1,6 +1,6 @@
 # 食物类型接口文档
 <h2>增加食物类型接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/addFoodType</h3>
+<h3>接口地址:http://address/Campus take-out/addFoodType</h3>
 <h3>Method:post</h3>
 <h3>入参</h3>
 <table>
@@ -73,7 +73,7 @@
 }
 </pre>
 <h2>删除食物接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/deleteFoodType</h3>
+<h3>接口地址:http://address/Campus take-out/deleteFoodType</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -92,7 +92,7 @@
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/deleteFoodType?ft_id=ac9afbd3-304b-49df-92cf-597a79fab500
+http://address/Campus take-out/deleteFoodType?ft_id=ac9afbd3-304b-49df-92cf-597a79fab500
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -137,7 +137,7 @@ http://pxyu.xin:8080/Campus take-out/deleteFoodType?ft_id=ac9afbd3-304b-49df-92c
 }
 </pre>
 <h2>编辑食物接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/updateFoodType</h3>
+<h3>接口地址:http://address/Campus take-out/updateFoodType</h3>
 <h3>Method:post</h3>
 <h3>入参</h3>
 <table>
@@ -210,7 +210,7 @@ http://pxyu.xin:8080/Campus take-out/deleteFoodType?ft_id=ac9afbd3-304b-49df-92c
 }
 </pre>
 <h2>通过ft_id获取食物类型信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/getFoodByFTID</h3>
+<h3>接口地址:http://address/Campus take-out/getFoodByFTID</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -229,7 +229,7 @@ http://pxyu.xin:8080/Campus take-out/deleteFoodType?ft_id=ac9afbd3-304b-49df-92c
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/getFoodByFTID?ft_id=f92b02c0-66c3-4f68-aed2-8fbfc4758416
+http://address/Campus take-out/getFoodByFTID?ft_id=f92b02c0-66c3-4f68-aed2-8fbfc4758416
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -297,7 +297,7 @@ http://pxyu.xin:8080/Campus take-out/getFoodByFTID?ft_id=f92b02c0-66c3-4f68-aed2
 }
 </pre>
 <h2>通过ft_mid获取食物分类信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/getFoodByFTMID</h3>
+<h3>接口地址:http://address/Campus take-out/getFoodByFTMID</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -316,7 +316,7 @@ http://pxyu.xin:8080/Campus take-out/getFoodByFTID?ft_id=f92b02c0-66c3-4f68-aed2
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/getFoodByFTMID?ft_mid=5c90e806-de0d-4099-b524-0fa30d62f008
+http://address/Campus take-out/getFoodByFTMID?ft_mid=5c90e806-de0d-4099-b524-0fa30d62f008
 </pre>
 <h3>出参字段</h3>
 <table>
