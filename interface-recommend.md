@@ -1,6 +1,6 @@
 # 推荐接口文档
 <h2>推荐注册接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/addRecommend</h3>
+<h3>接口地址:http://address/Campus take-out/addRecommend</h3>
 <h3>Method:post</h3>
 <h3>入参</h3>
 <table>
@@ -101,7 +101,7 @@
 }
 </pre>
 <h2>删除推荐接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/deleteRecommend</h3>
+<h3>接口地址:http://address/Campus take-out/deleteRecommend</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -120,7 +120,7 @@
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/deleteRecommend?r_id=ff19a421-b6b5-47c7-b0af-f05a08ce8faa
+http://address/Campus take-out/deleteRecommend?r_id=ff19a421-b6b5-47c7-b0af-f05a08ce8faa
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -165,7 +165,7 @@ http://pxyu.xin:8080/Campus take-out/deleteRecommend?r_id=ff19a421-b6b5-47c7-b0a
 }
 </pre>
 <h2>通r_id获取推荐信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/getRecommendByRID</h3>
+<h3>接口地址:http://address/Campus take-out/getRecommendByRID</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -184,7 +184,7 @@ http://pxyu.xin:8080/Campus take-out/deleteRecommend?r_id=ff19a421-b6b5-47c7-b0a
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/getRecommendByRID?r_id=271918cc-8ca4-49ea-9f48-c817b0aef11f
+http://address/Campus take-out/getRecommendByRID?r_id=271918cc-8ca4-49ea-9f48-c817b0aef11f
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -280,7 +280,7 @@ http://pxyu.xin:8080/Campus take-out/getRecommendByRID?r_id=271918cc-8ca4-49ea-9
 }
 </pre>
 <h2>获取所有推荐信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/getAllRecommend</h3>
+<h3>接口地址:http://address/Campus take-out/getAllRecommend</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -299,7 +299,7 @@ http://pxyu.xin:8080/Campus take-out/getRecommendByRID?r_id=271918cc-8ca4-49ea-9
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/getAllRecommend
+http://address/Campus take-out/getAllRecommend
 </pre>
 <h3>出参字段</h3>
 <table>
