@@ -310,7 +310,7 @@ http://pxyu.xin:8080/Campus take-out/getFoodByFTID?ft_id=f92b02c0-66c3-4f68-aed2
 <tr>
 <td>ft_mid</td>
 <td>string</td>
-<td>S所属商家id</td>
+<td>所属商家id</td>
 <td>必传</td>
 </tr>
 </table>
