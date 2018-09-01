@@ -88,7 +88,8 @@
 }
 }
 </pre>
-### 评价图片上传接口
+
+<h3> 评价图片上传接口</h3>
 <h3>接口地址:http://pxyu.xin:8080/Campus take-out/fileUploadEvaluate</h3>
 <h3>Method:post</h3>
 <h3>出参字段</h3>
@@ -177,7 +178,7 @@
 }
 }
 </pre>
-### 食物图片上传接口
+<h3>食物图片上传接口</h3>
 <h3>接口地址:http://pxyu.xin:8080/Campus take-out/fileUploadFood</h3>
 <h3>Method:post</h3>
 <h3>出参字段</h3>
