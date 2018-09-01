@@ -1,6 +1,6 @@
 # 用户接口文档
 <h2>生成新用户接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/addUser</h3>
+<h3>接口地址:http://address/Campus take-out/addUser</h3>
 <h3>Method:post</h3>
 <h3>入参</h3>
 <table>
@@ -87,7 +87,7 @@
 }
 </pre>
 <h2>删除用户接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/deleteUser</h3>
+<h3>接口地址:http://address/Campus take-out/deleteUser</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -106,7 +106,7 @@
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/deleteUser?u_id=bf94fd37-76c9-41a6-a122-8cac9e887c12
+http://address/Campus take-out/deleteUser?u_id=bf94fd37-76c9-41a6-a122-8cac9e887c12
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -151,7 +151,7 @@ http://pxyu.xin:8080/Campus take-out/deleteUser?u_id=bf94fd37-76c9-41a6-a122-8ca
 }
 </pre>
 <h2>编辑用户信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/updateUser</h3>
+<h3>接口地址:http://address/Campus take-out/updateUser</h3>
 <h3>Method:post</h3>
 <h3>入参</h3>
 <table>
