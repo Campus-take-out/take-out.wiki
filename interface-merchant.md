@@ -2030,8 +2030,7 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMSendPrice</pre>
 </pre>
 <h2>获取推荐的商家信息接口</h2>
 <h3>
-接口地址:http://pxyu.xin:8080/Campus take-out/getMerchantByMRecommend
-</h3>
+接口地址:http://pxyu.xin:8080/Campus take-out/getMerchantByMRecommend</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -2227,7 +2226,7 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMRecommend
 <pre>
 {
 "code":"200",
-"msg":"按照m_sendprice降序查询成功",
+"msg":"查询推荐商家成功",
 "time":1535776915960,
 "data":
 [
