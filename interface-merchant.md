@@ -527,6 +527,12 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMID?m_id=32ac0ea6-cf1b-4977-ab
 <td>2</td>
 <td>是否支持及时配送(0是 1否)</td>
 </tr>
+<tr>
+<td>m_notice</td>
+<td>string</td>
+<td>商家公告</td>
+<td>无</td>
+</tr>
 </table>
 <h3>出参示例</h3>
 <pre>
@@ -558,7 +564,8 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMID?m_id=32ac0ea6-cf1b-4977-ab
 "m_sendprice":4.0,
 "m_sale":100,
 "m_redactivity":"xxxxxxxx",
-"m_timedelivery":1
+"m_timedelivery":1,
+"m_notice":"xXx"
 }
 }
 </pre>
@@ -754,6 +761,12 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMStatus?m_status=1
 <td>2</td>
 <td>是否支持及时配送(0是 1否)</td>
 </tr>
+<tr>
+<td>m_notice</td>
+<td>string</td>
+<td>商家公告</td>
+<td>无</td>
+</tr>
 </table>
 <h3>出参示例</h3>
 <pre>
@@ -786,7 +799,8 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMStatus?m_status=1
 "m_sendprice":4.0,
 "m_sale":100,
 "m_redactivity":"xxxxxxxx",
-"m_timedelivery":0
+"m_timedelivery":0,
+"m_notice":"xxxxx"
 }
 ]
 }
@@ -984,6 +998,12 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMType?m_type=2
 <td>2</td>
 <td>是否支持及时配送(0是 1否)</td>
 </tr>
+<tr>
+<td>m_notice</td>
+<td>string</td>
+<td>商家公告</td>
+<td>无</td>
+</tr>
 </table>
 <h3>出参示例</h3>
 <pre>
@@ -1012,7 +1032,8 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMType?m_type=2
 "m_sendprice":20.0,
 "m_sale":120,
 "m_redactivity":"xxxxxxxxxxxxxxxxx",
-"m_timedelivery":0
+"m_timedelivery":0,
+"m_notice":"xxxx"
 }
 ]
 }
@@ -1211,6 +1232,12 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMEvaluate
 <td>2</td>
 <td>是否支持及时配送(0是 1否)</td>
 </tr>
+<tr>
+<td>m_notice</td>
+<td>string</td>
+<td>商家公告</td>
+<td>无</td>
+</tr>
 </table>
 <h3>出参示例</h3>
 <pre>
@@ -1267,7 +1294,8 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMEvaluate
 "m_sendprice":2.0,
 "m_sale":100,
 "m_redactivity":"",
-"m_timedelivery":0
+"m_timedelivery":0,
+"m_notice":"XX"
 }
 ]
 }
@@ -1465,6 +1493,12 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMSale
 <td>2</td>
 <td>是否支持及时配送(0是 1否)</td>
 </tr>
+<tr>
+<td>m_notice</td>
+<td>string</td>
+<td>商家公告</td>
+<td>无</td>
+</tr>
 </table>
 <h3>出参示例</h3>
 <pre>
@@ -1521,7 +1555,8 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMSale
 "m_sendprice":2.0,
 "m_sale":100,
 "m_redactivity":"",
-"m_timedelivery":0
+"m_timedelivery":0,
+"m_notice":"XXXXXXXX"
 }
 ]
 }
@@ -1720,6 +1755,12 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMPrice
 <td>2</td>
 <td>是否支持及时配送(0是 1否)</td>
 </tr>
+<tr>
+<td>m_notice</td>
+<td>string</td>
+<td>商家公告</td>
+<td>无</td>
+</tr>
 </table>
 <h3>出参示例</h3>
 <pre>
@@ -1751,7 +1792,8 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMPrice
 "m_sendprice":20.0,
 "m_sale":120,
 "m_redactivity":"xxxxxxxxxxxxxxxxx",
-"m_timedelivery":0
+"m_timedelivery":0,
+"m_notice":"XXXXXXX"
 },
 {
 "m_id":"5c90e806-de0d-4099-b524-0fa30d62f008",
@@ -1776,7 +1818,8 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMPrice
 "m_sendprice":2.0,
 "m_sale":100,
 "m_redactivity":"",
-"m_timedelivery":0
+"m_timedelivery":0,
+"m_notice":"XXXXXXX"
 }
 ]
 }
@@ -1974,6 +2017,12 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMSendPrice</pre>
 <td>2</td>
 <td>是否支持及时配送(0是 1否)</td>
 </tr>
+<tr>
+<td>m_notice</td>
+<td>string</td>
+<td>商家公告</td>
+<td>无</td>
+</tr>
 </table>
 <h3>出参示例</h3>
 <pre>
@@ -2005,7 +2054,8 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMSendPrice</pre>
 "m_sendprice":20.0,
 "m_sale":120,
 "m_redactivity":"xxxxxxxxxxxxxxxxx",
-"m_timedelivery":0
+"m_timedelivery":0,
+"m_notice":"ZZ"
 },
 {
 "m_id":"5c90e806-de0d-4099-b524-0fa30d62f008",
@@ -2030,7 +2080,8 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMSendPrice</pre>
 "m_sendprice":9992.0,
 "m_sale":100,
 "m_redactivity":"",
-"m_timedelivery":0
+"m_timedelivery":0,
+"m_notice":"XXXXXX"
 }
 ]
 }
@@ -2228,6 +2279,12 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMRecommend
 <td>2</td>
 <td>是否支持及时配送(0是 1否)</td>
 </tr>
+<tr>
+<td>m_notice</td>
+<td>string</td>
+<td>商家公告</td>
+<td>无</td>
+</tr>
 </table>
 <h3>出参示例</h3>
 <pre>
@@ -2259,7 +2316,8 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMRecommend
 "m_sendprice":20.0,
 "m_sale":120,
 "m_redactivity":"xxxxxxxxxxxxxxxxx",
-"m_timedelivery":0
+"m_timedelivery":0,
+"m_notice":"XXXXXX"
 },
 {
 "m_id":"5c90e806-de0d-4099-b524-0fa30d62f008",
@@ -2284,7 +2342,8 @@ http://pxyu.xin:8080/Campus take-out/getMerchantByMRecommend
 "m_sendprice":9992.0,
 "m_sale":100,
 "m_redactivity":"",
-"m_timedelivery":0
+"m_timedelivery":0,
+"m_notice":"xxxxxxxxx"
 }
 ]
 }
