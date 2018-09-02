@@ -605,7 +605,7 @@ http://address/Campus take-out/getFoodByFMID?f_mid=5c90e806-de0d-4099-b524-0fa30
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/getFoodByFTMID?f_ftid=5c90e806-de0d-4099-b524-0fa30d62f001&f_mid=5c90e806-de0d-4099-b524-0fa30d62f008
+http://address/Campus take-out/getFoodByFTMID?f_ftid=5c90e806-de0d-4099-b524-0fa30d62f001&f_mid=5c90e806-de0d-4099-b524-0fa30d62f008
 </pre>
 <h3>出参字段</h3>
 <table>
