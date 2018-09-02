@@ -255,7 +255,7 @@ http://address/Campus take-out/deleteMerchant?m_id=aba2ece0-6608-4b30-b60b-6fd04
 "data":null
 }
 </pre>
-<h2>编辑商家信息(m_status)接口</h2>
+<h2>编辑商家信息接口</h2>
 <h3>接口地址:http://address/Campus take-out/updateMerchant</h3>
 <h3>Method:post</h3>
 <h3>入参</h3>
@@ -279,6 +279,30 @@ http://address/Campus take-out/deleteMerchant?m_id=aba2ece0-6608-4b30-b60b-6fd04
 <td>必传</td>
 </tr>
 <tr>
+<td>m_name</td>
+<td>String</td>
+<td>商家名称</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>m_address</td>
+<td>String</td>
+<td>商家地址</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>m_description</td>
+<td>String</td>
+<td>商家描述</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>m_tel</td>
+<td>String</td>
+<td>商家电话</td>
+<td>必传</td>
+</tr>
+<tr>
 <td>m_notice</td>
 <td>string</td>
 <td>商家公告</td>
@@ -289,8 +313,12 @@ http://address/Campus take-out/deleteMerchant?m_id=aba2ece0-6608-4b30-b60b-6fd04
 <pre>
 {
   "m_status":"1",
-  "m_id":"f6f58a27-420c-4ae2-b808-76e3ff761c97",
-  "m_notice":"XXXXXXXXXX"
+  "m_id":"2aa049dd-fb58-4e6c-ab11-93815ac3a4f5",
+  "m_notice":"XXXXXXXXXX",
+  "m_address":"xxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "m_description":"xxxx",
+  "m_tel":"xxxxxxxxxx",
+  "m_name":"xx"
 }
 </pre>
 <h3>出参字段</h3>
