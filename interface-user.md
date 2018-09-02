@@ -252,7 +252,7 @@ http://address/Campus take-out/deleteUser?u_id=bf94fd37-76c9-41a6-a122-8cac9e887
 }
 </pre>
 <h2>通过u_id获取用户信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/Campus take-out/getUserByUID</h3>
+<h3>接口地址:http://address/Campus take-out/getUserByUID</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -271,7 +271,7 @@ http://address/Campus take-out/deleteUser?u_id=bf94fd37-76c9-41a6-a122-8cac9e887
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/Campus take-out/getUserByUID?u_id=318b124a-365b-4faa-a4d8-a5e77fde3951</pre>
+http://address/Campus take-out/getUserByUID?u_id=318b124a-365b-4faa-a4d8-a5e77fde3951</pre>
 <h3>出参字段</h3>
 <table>
 <tr>
