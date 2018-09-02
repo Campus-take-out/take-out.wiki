@@ -35,7 +35,7 @@
 <td>必传</td>
 </tr>
 <tr>
-<td>e_allrating/td>
+<td>e_allrating</td>
 <td>double</td>
 <td>总评</td>
 <td>必传</td>
