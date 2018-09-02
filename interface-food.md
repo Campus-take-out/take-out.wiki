@@ -450,7 +450,7 @@ http://address/Campus take-out/getFoodByFID?f_id=f92b02c0-66c3-4f68-aed2-8fbfc47
 <tr>
 <td>f_mid</td>
 <td>string</td>
-<td>S所属商家id</td>
+<td>所属商家id</td>
 <td>必传</td>
 </tr>
 </table>
@@ -593,13 +593,13 @@ http://address/Campus take-out/getFoodByFMID?f_mid=5c90e806-de0d-4099-b524-0fa30
 <tr>
 <td>f_mid</td>
 <td>string</td>
-<td>S所属商家id</td>
+<td>所属商家id</td>
 <td>必传</td>
 </tr>
 <tr>
 <td>f_ftid</td>
 <td>string</td>
-<td>S所属菜品分类id</td>
+<td>所属菜品分类id</td>
 <td>必传</td>
 </tr>
 </table>
@@ -744,7 +744,7 @@ http://pxyu.xin:8080/Campus take-out/getFoodByFTMID?f_ftid=5c90e806-de0d-4099-b5
 <tr>
 <td>f_mid</td>
 <td>string</td>
-<td>S所属商家id</td>
+<td>所属商家id</td>
 <td>必传</td>
 </tr>
 </table>
@@ -887,7 +887,7 @@ http://address/Campus take-out/getFoodByFTID?f_ftid=5c90e806-de0d-4099-b524-0fa3
 <tr>
 <td>f_chara</td>
 <td>int</td>
-<td>c菜品特色标记</td>
+<td>菜品特色标记</td>
 <td>必传</td>
 </tr>
 </table>
