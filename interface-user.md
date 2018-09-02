@@ -197,16 +197,30 @@ http://address/Campus take-out/deleteUser?u_id=bf94fd37-76c9-41a6-a122-8cac9e887
 <td>地址</td>
 <td>必传</td>
 </tr>
+<tr>
+<td>u_loginid</td>
+<td>string</td>
+<td>联系方式</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>u_sex</td>
+<td>int</td>
+<td>性别</td>
+<td>必传</td>
+</tr>
 </table>
 <h3>入参示例</h3>
 <pre>
 {
-   "u_id":"60323ddf-50ef-4168-8772-1a10ff52a213",
+   "u_id":"318b124a-365b-4faa-a4d8-a5e77fde3951",
    "u_name":"xx",
    "u_nationid":"1",
    "u_provinceid":"1",
    "u_cityid":"1",
-   "u_address":"xxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+   "u_address":"xxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "u_sex":"0",
+   "u_loginid":"1111112222"
 }
 </pre>
 <h3>出参字段</h3>
