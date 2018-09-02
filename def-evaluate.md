@@ -74,6 +74,7 @@ CREATE TABLE `evaluate` (
   `e_sendrating` double(8,0) DEFAULT '0',
   `e_comment` varchar(255) COLLATE utf8_bin DEFAULT '',
   `e_imgurl` varchar(255) COLLATE utf8_bin DEFAULT '',
+  `e_createtime` datetime(4) DEFAULT NULL,
   PRIMARY KEY (`e_id`),
   KEY `e_mid` (`e_mid`),
   KEY `e_uid` (`e_uid`),
