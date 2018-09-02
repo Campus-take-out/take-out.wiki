@@ -55,6 +55,12 @@
 <td>255</td>
 <td>评价图片(数组)</td>
 </tr>
+<tr>
+<td>e_createtime</td>
+<td>datetime</td>
+<td>4</td>
+<td>评价创建时间</td>
+</tr>
 </table>
 <h3>sql</h3>
 <pre>
