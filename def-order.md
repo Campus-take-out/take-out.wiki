@@ -83,7 +83,7 @@
 <td>o_paystatus</td>
 <td>tinyint</td>
 <td>2</td>
-<td>支付状态</td>
+<td>支付状态(0未支付 1已支付)</td>
 </tr>
 <tr>
 <td>o_num</td>
