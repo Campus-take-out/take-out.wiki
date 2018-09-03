@@ -107,12 +107,6 @@
 <td>必传</td>
 </tr>
 <tr>
-<td>m_sale</td>
-<td>int</td>
-<td>月销量</td>
-<td>必传</td>
-</tr>
-<tr>
 <td>m_redactivity</td>
 <td>String</td>
 <td>满减活动</td>
@@ -144,7 +138,6 @@
    "m_avatime":"30",
    "m_price":"23.1",
    "m_sendprice":"4.5",
-   "m_sale":"100",
    "m_redactivity":"xxxxxxxx",
    "m_timedelivery":"1"
 }
