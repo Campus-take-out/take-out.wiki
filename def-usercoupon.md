@@ -29,7 +29,7 @@
 <td>uc_status</td>
 <td>tinyint</td>
 <td>2</td>
-<td>优惠券状态(0有效 1失效)</td>
+<td>优惠券状态(0有效 1失效 -1已使用)</td>
 </tr>
 </table>
 <h3>sql</h3>
