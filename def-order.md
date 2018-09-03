@@ -83,7 +83,7 @@
 <td>o_paystatus</td>
 <td>tinyint</td>
 <td>2</td>
-<td>支付状态(0未支付 1已支付)</td>
+<td>支付状态(0未支付 1已支付 -1取消订单)</td>
 </tr>
 <tr>
 <td>o_num</td>
@@ -108,7 +108,7 @@ CREATE TABLE `order` (
   `o_createtime` datetime(4) DEFAULT NULL,
   `o_arrivetime` datetime(4) DEFAULT NULL,
   `o_note` varchar(255) COLLATE utf8_bin DEFAULT '',
-  `o_paystatus` tinyint(2) DEFAULT '0',
+  `o_paystatus` tinyint(3) DEFAULT '0',
   `o_num` int(10) DEFAULT '1',
   PRIMARY KEY (`o_id`),
   KEY `o_mid` (`o_mid`),
