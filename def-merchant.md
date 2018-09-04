@@ -163,6 +163,12 @@
 <td>18</td>
 <td>配送总评</td>
 </tr>
+<tr>
+<td>m_distance</td>
+<td>double</td>
+<td>20</td>
+<td>用户与商家距离</td>
+</tr>
 </table>
 <h3>sql</h3>
 <pre>
@@ -194,6 +200,7 @@ CREATE TABLE `merchant` (
   `m_notice` varchar(255) COLLATE utf8_bin DEFAULT '',
   `m_foodrating` double(18,0) DEFAULT '0',
   `m_sendrating` double(18,0) DEFAULT '0',
+  `m_distance` double(50,20) DEFAULT '0.00000000000000000000',
   PRIMARY KEY (`m_id`),
   KEY `m_nationid` (`m_nationid`),
   KEY `m_provinceid` (`m_provinceid`),
