@@ -51,7 +51,7 @@
 </tr>
 <tr>
 <td>f_ischara</td>
-<td>tinyint/td>
+<td>tinyint</td>
 <td>2</td>
 <td>是否是特色菜(0是 1否)</td>
 </tr>
