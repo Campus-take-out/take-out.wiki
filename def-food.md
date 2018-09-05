@@ -77,7 +77,7 @@
 <td>f_key</td>
 <td>varchar</td>
 <td>255</td>
-<td>菜品关键字</td>
+<td>菜品关键字(用于搜索)</td>
 </tr>
 </table>
 <h3>sql</h3>
