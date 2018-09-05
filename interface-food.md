@@ -64,6 +64,12 @@
 <td>菜品描述</td>
 <td>必传</td>
 </tr>
+<tr>
+<td>f_key</td>
+<td>String</td>
+<td>菜品关键字(以逗号作为分隔符)</td>
+<td>必传</td>
+</tr>
 </table>
 <h3>入参示例</h3>
 <pre>
@@ -76,7 +82,8 @@
 "f_dprice":"3.22",
 "f_ischara":"0",
 "f_status":"0",
-"f_description":"xxxxxxx"
+"f_description":"xxxxxxx",
+"f_key":"xx,xx,xx"
 }
 </pre>
 <h3>出参字段</h3>
