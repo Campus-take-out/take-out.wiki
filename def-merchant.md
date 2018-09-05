@@ -169,6 +169,12 @@
 <td>20</td>
 <td>用户与商家距离</td>
 </tr>
+<tr>
+<td>m_key</td>
+<td>varchar</td>
+<td>255</td>
+<td>商家关键字(用于搜索)</td>
+</tr>
 </table>
 <h3>sql</h3>
 <pre>
@@ -183,24 +189,25 @@ CREATE TABLE `merchant` (
   `m_description` varchar(255) COLLATE utf8_bin NOT NULL DEFAULT '',
   `m_type` tinyint(4) DEFAULT '0',
   `m_address` varchar(100) COLLATE utf8_bin DEFAULT '',
-  `m_lon` double(28,0) DEFAULT '0',
-  `m_lat` double(28,0) DEFAULT '0',
+  `m_lon` double(18,8) DEFAULT '0.00000000',
+  `m_lat` double(18,8) DEFAULT '0.00000000',
   `m_tel` varchar(20) COLLATE utf8_bin NOT NULL DEFAULT '',
-  `m_evaluate` double(28,0) DEFAULT '0',
+  `m_evaluate` double(18,8) DEFAULT '5.00000000',
   `m_rank` tinyint(3) DEFAULT '0',
   `m_begintime` varchar(100) COLLATE utf8_bin DEFAULT '',
   `m_endtime` varchar(100) COLLATE utf8_bin DEFAULT '',
   `m_status` tinyint(2) DEFAULT '0',
   `m_avatime` int(11) DEFAULT '60',
-  `m_price` double(28,0) DEFAULT '20',
-  `m_sendprice` double(28,0) DEFAULT '2',
+  `m_price` double(18,8) DEFAULT '15.00000000',
+  `m_sendprice` double(18,8) DEFAULT '3.50000000',
   `m_sale` int(255) DEFAULT '100',
   `m_redactivity` varchar(255) COLLATE utf8_bin DEFAULT '',
   `m_timedelivery` tinyint(2) DEFAULT '0',
   `m_notice` varchar(255) COLLATE utf8_bin DEFAULT '',
-  `m_foodrating` double(18,0) DEFAULT '0',
-  `m_sendrating` double(18,0) DEFAULT '0',
-  `m_distance` double(50,20) DEFAULT '0.00000000000000000000',
+  `m_foodrating` double(18,8) DEFAULT '5.00000000',
+  `m_sendrating` double(18,8) DEFAULT '5.00000000',
+  `m_distance` double(18,8) DEFAULT '0.00000000',
+  `m_key` varchar(255) COLLATE utf8_bin DEFAULT '',
   PRIMARY KEY (`m_id`),
   KEY `m_nationid` (`m_nationid`),
   KEY `m_provinceid` (`m_provinceid`),
