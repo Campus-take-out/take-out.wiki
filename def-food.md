@@ -73,6 +73,12 @@
 <td>255</td>
 <td>菜品销量</td>
 </tr>
+<tr>
+<td>f_key</td>
+<td>varchar</td>
+<td>255</td>
+<td>菜品关键字</td>
+</tr>
 </table>
 <h3>sql</h3>
 <pre>
@@ -83,12 +89,13 @@ CREATE TABLE `food` (
   `f_mid` varchar(36) COLLATE utf8_bin NOT NULL,
   `f_name` varchar(25) COLLATE utf8_bin DEFAULT '',
   `f_avatarurl` varchar(255) COLLATE utf8_bin DEFAULT '',
-  `f_price` double(8,0) DEFAULT '0',
-  `f_dprice` double(8,0) DEFAULT '0',
+  `f_price` double(18,8) DEFAULT '0.00000000',
+  `f_dprice` double(18,8) DEFAULT '0.00000000',
   `f_ischara` tinyint(2) DEFAULT '0',
   `f_status` tinyint(2) DEFAULT '0',
   `f_description` varchar(255) COLLATE utf8_bin DEFAULT '',
   `f_sale` int(255) DEFAULT '10',
+  `f_key` varchar(255) COLLATE utf8_bin DEFAULT '',
   PRIMARY KEY (`f_id`),
   KEY `f_ftid` (`f_ftid`),
   KEY `f_mid` (`f_mid`),
