@@ -118,6 +118,12 @@
 <td>是否及时配送</td>
 <td>必传</td>
 </tr>
+<tr>
+<td>m_key</td>
+<td>String</td>
+<td>商家关键字(以逗号做分隔符)</td>
+<td>必传</td>
+</tr>
 </table>
 <h3>入参示例</h3>
 <pre>
@@ -139,7 +145,8 @@
    "m_price":"23.1",
    "m_sendprice":"4.5",
    "m_redactivity":"xxxxxxxx",
-   "m_timedelivery":"1"
+   "m_timedelivery":"1",
+   "m_key":"xx,xxxx,xx"
 }
 </pre>
 <h3>出参字段</h3>
