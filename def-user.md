@@ -9,8 +9,8 @@
 </tr>
 <tr>
 <td>u_id</td>
-<td>varchar</td>
-<td>36</td>
+<td>int</td>
+<td>10</td>
 <td>主键u_id</td>
 </tr>
 <tr>
@@ -103,27 +103,41 @@
 <td>10</td>
 <td>省份</td>
 </tr>
+<tr>
+<td>u_day</td>
+<td>int</td>
+<td>10</td>
+<td>日增用户数量</td>
+</tr>
+<tr>
+<td>u_totle</td>
+<td>int</td>
+<td>10</td>
+<td>总用户数量<td>
+</tr>
 </table>
 <h3>sql</h3>
 <pre>
 DROP TABLE IF EXISTS `user`;
 CREATE TABLE `user` (
-  `u_id` varchar(36) COLLATE utf8_bin NOT NULL,
+  `u_id` int(10) NOT NULL AUTO_INCREMENT,
   `u_loginid` varchar(20) COLLATE utf8_bin NOT NULL DEFAULT '',
   `u_nickname` varchar(20) COLLATE utf8_bin DEFAULT '',
   `u_name` varchar(20) COLLATE utf8_bin DEFAULT '',
   `u_sex` tinyint(2) DEFAULT '0',
   `u_avatarurl` varchar(100) COLLATE utf8_bin DEFAULT '',
-  `u_lon` double(8,0) DEFAULT '0',
-  `u_lat` double(8,0) DEFAULT '0',
+  `u_lon` double(18,8) DEFAULT '0.00000000',
+  `u_lat` double(18,8) DEFAULT '0.00000000',
   `u_rank` tinyint(3) DEFAULT '0',
   `u_credit` int(25) DEFAULT '100',
   `u_collectionurl` varchar(100) COLLATE utf8_bin DEFAULT '',
   `u_address` varchar(60) COLLATE utf8_bin DEFAULT '',
   `u_registertime` datetime(4) DEFAULT NULL,
-  `u_nationid` int(10) DEFAULT NULL,
-  `u_provinceid` int(10) DEFAULT NULL,
-  `u_cityid` int(10) DEFAULT NULL,
+  `u_nationid` int(10) DEFAULT '3',
+  `u_provinceid` int(10) DEFAULT '6',
+  `u_cityid` int(10) DEFAULT '2122',
+  `u_day` int(10) DEFAULT '0',
+  `u_totle` int(10) DEFAULT '0',
   PRIMARY KEY (`u_id`),
   KEY `u_nationid` (`u_nationid`),
   KEY `u_provinceid` (`u_provinceid`),
@@ -131,8 +145,7 @@ CREATE TABLE `user` (
   CONSTRAINT `u_cityid` FOREIGN KEY (`u_cityid`) REFERENCES `city` (`c_id`),
   CONSTRAINT `u_nationid` FOREIGN KEY (`u_nationid`) REFERENCES `nation` (`n_id`),
   CONSTRAINT `u_provinceid` FOREIGN KEY (`u_provinceid`) REFERENCES `province` (`p_id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_bin;
-
+) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8 COLLATE=utf8_bin;
 </pre>
 
 
