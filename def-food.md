@@ -9,20 +9,20 @@
 </tr>
 <tr>
 <td>f_id</td>
-<td>varchar</td>
-<td>36</td>
+<td>int</td>
+<td>10</td>
 <td>f_id(主键)</td>
 </tr>
 <tr>
 <td>f_ftid</td>
-<td>varchar</td>
-<td>36</td>
+<td>int</td>
+<td>10</td>
 <td>菜品分类id(外键)</td>
 </tr>
 <tr>
 <td>f_mid</td>
-<td>varchar</td>
-<td>36</td>
+<td>int</td>
+<td>10</td>
 <td>所属商家id(外键)</td>
 </tr>
 <tr>
@@ -79,14 +79,20 @@
 <td>255</td>
 <td>菜品关键字(用于搜索)</td>
 </tr>
+<tr>
+<td>f_evaluate</td>
+<td>double</td>
+<td>8</td>
+<td>菜品评价</td>
+</tr>
 </table>
 <h3>sql</h3>
 <pre>
 DROP TABLE IF EXISTS `food`;
 CREATE TABLE `food` (
-  `f_id` varchar(36) COLLATE utf8_bin NOT NULL,
-  `f_ftid` varchar(36) COLLATE utf8_bin NOT NULL,
-  `f_mid` varchar(36) COLLATE utf8_bin NOT NULL,
+  `f_id` int(10) NOT NULL AUTO_INCREMENT,
+  `f_ftid` int(10) NOT NULL,
+  `f_mid` int(10) NOT NULL,
   `f_name` varchar(25) COLLATE utf8_bin DEFAULT '',
   `f_avatarurl` varchar(255) COLLATE utf8_bin DEFAULT '',
   `f_price` double(18,8) DEFAULT '0.00000000',
