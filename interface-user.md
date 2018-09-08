@@ -99,7 +99,7 @@
 </tr>
 <tr>
 <td>u_id</td>
-<td>string</td>
+<td>int</td>
 <td>用户id</td>
 <td>必传</td>
 </tr>
@@ -163,7 +163,7 @@ http://address/Campus take-out/deleteUser?u_id=bf94fd37-76c9-41a6-a122-8cac9e887
 </tr>
 <tr>
 <td>u_id</td>
-<td>string</td>
+<td>int</td>
 <td>用户id</td>
 <td>必传</td>
 </tr>
@@ -278,7 +278,7 @@ http://address/Campus take-out/deleteUser?u_id=bf94fd37-76c9-41a6-a122-8cac9e887
 </tr>
 <tr>
 <td>u_id</td>
-<td>string</td>
+<td>int</td>
 <td>用户id</td>
 <td>必传</td>
 </tr>
@@ -442,7 +442,7 @@ http://address/Campus take-out/deleteUser?u_id=bf94fd37-76c9-41a6-a122-8cac9e887
 </tr>
 <tr>
 <td>u_id</td>
-<td>string</td>
+<td>int</td>
 <td>用户id</td>
 <td>必传</td>
 </tr>
@@ -522,7 +522,7 @@ http://address/Campus take-out/deleteUser?u_id=bf94fd37-76c9-41a6-a122-8cac9e887
 </tr>
 <tr>
 <td>u_id</td>
-<td>string</td>
+<td>int</td>
 <td>用户id</td>
 <td>必传</td>
 </tr>
@@ -595,7 +595,7 @@ http://address/Campus take-out/deleteUser?u_id=bf94fd37-76c9-41a6-a122-8cac9e887
 </tr>
 <tr>
 <td>u_id</td>
-<td>string</td>
+<td>int</td>
 <td>用户id</td>
 <td>必传</td>
 </tr>
@@ -637,7 +637,7 @@ http://address/Campus take-out/getUserByUID?u_id=318b124a-365b-4faa-a4d8-a5e77fd
 </tr>
 <tr>
 <td>u_id</td>
-<td>varchar</td>
+<td>int</td>
 <td>主键u_id</td>
 <td>无</td>
 </tr>
@@ -731,6 +731,18 @@ http://address/Campus take-out/getUserByUID?u_id=318b124a-365b-4faa-a4d8-a5e77fd
 <td>省份</td>
 <td>无</td>
 </tr>
+<tr>
+<td>u_totle</td>
+<td>int</td>
+<td>所有用户数量</td>
+<td>无</td>
+</tr>
+<tr>
+<td>u_day</td>
+<td>int</td>
+<td>日增用户</td>
+<td>无</td>
+</tr>
 </table>
 <h3>出参示例</h3>
 <pre>
@@ -755,7 +767,9 @@ http://address/Campus take-out/getUserByUID?u_id=318b124a-365b-4faa-a4d8-a5e77fd
 "u_credit":100,
 "u_collectionurl":null,
 "u_address":"",
-"u_registertime":"2018-08-11 08:51:03.0"
+"u_registertime":"2018-08-11 08:51:03.0",
+"u_totle":0,
+"u_day":3
 }
 }
 </pre>
@@ -890,6 +904,18 @@ http://address/Campus take-out/getUserByUID?u_id=318b124a-365b-4faa-a4d8-a5e77fd
 <td>省份</td>
 <td>无</td>
 </tr>
+<tr>
+<td>u_totle</td>
+<td>int</td>
+<td>所有用户数量</td>
+<td>无</td>
+</tr>
+<tr>
+<td>u_day</td>
+<td>int</td>
+<td>日增用户</td>
+<td>无</td>
+</tr>
 </table>
 <h3>出参示例</h3>
 <pre>
@@ -915,7 +941,9 @@ http://address/Campus take-out/getUserByUID?u_id=318b124a-365b-4faa-a4d8-a5e77fd
 "u_credit":100,
 "u_collectionurl":null,
 "u_address":"",
-"u_registertime":"2018-08-11 08:51:03.0"
+"u_registertime":"2018-08-11 08:51:03.0",
+"u_totle":21,
+"u_day":2
 },
 {
 "u_id":"3f65b41c-cefd-4746-ba0c-fcda53123718",
@@ -934,6 +962,8 @@ http://address/Campus take-out/getUserByUID?u_id=318b124a-365b-4faa-a4d8-a5e77fd
 "u_collectionurl":null,
 "u_address":"",
 "u_registertime":"2018-08-31 16:13:13.0"
+"u_totle":21,
+"u_day":2
 }
 ]
 }
