@@ -9,14 +9,14 @@
 </tr>
 <tr>
 <td>ft_id</td>
-<td>varchar</td>
-<td>36</td>
+<td>int</td>
+<td>10</td>
 <td>ft_id(主键)</td>
 </tr>
 <tr>
 <td>ft_mid</td>
-<td>varchar</td>
-<td>36</td>
+<td>int</td>
+<td>10</td>
 <td>菜品分类所属商家id(外键)</td>
 </tr>
 <tr>
@@ -30,8 +30,8 @@
 <pre>
 DROP TABLE IF EXISTS `foodtype`;
 CREATE TABLE `foodtype` (
-  `ft_id` varchar(36) COLLATE utf8_bin NOT NULL,
-  `ft_mid` varchar(36) COLLATE utf8_bin NOT NULL,
+  `ft_id` int(10) NOT NULL AUTO_INCREMENT,
+  `ft_mid` int(10) NOT NULL,
   `ft_name` varchar(25) COLLATE utf8_bin NOT NULL DEFAULT '',
   PRIMARY KEY (`ft_id`),
   KEY `f_mid` (`ft_mid`),
