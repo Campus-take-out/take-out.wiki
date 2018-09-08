@@ -9,8 +9,8 @@
 </tr>
 <tr>
 <td>m_id</td>
-<td>varchar</td>
-<td>36</td>
+<td>int</td>
+<td>10</td>
 <td>m_id(主键自增)</td>
 </tr>
 <tr>
@@ -180,7 +180,7 @@
 <pre>
 DROP TABLE IF EXISTS `merchant`;
 CREATE TABLE `merchant` (
-  `m_id` varchar(36) COLLATE utf8_bin NOT NULL,
+  `m_id` int(10) NOT NULL AUTO INCREMENT,
   `m_nationid` int(10) NOT NULL,
   `m_provinceid` int(10) NOT NULL,
   `m_cityid` int(10) NOT NULL,
