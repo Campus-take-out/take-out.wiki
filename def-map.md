@@ -15,8 +15,8 @@
 </tr>
 <tr>
 <td>m_mid</td>
-<td>varchar</td>
-<td>36</td>
+<td>int</td>
+<td>10</td>
 <td>所属商家id(外键)</td>
 </tr>
 <tr>
@@ -38,7 +38,7 @@ DROP TABLE IF EXISTS `map`;
 CREATE TABLE `map` (
   `m_id` int(10) NOT NULL AUTO_INCREMENT,
   `m_name` varchar(255) COLLATE utf8_bin DEFAULT '',
-  `m_mid` varchar(36) COLLATE utf8_bin DEFAULT NULL,
+  `m_mid` int(10) NOT NULL,
   `m_mapping` varchar(255) COLLATE utf8_bin DEFAULT '',
   PRIMARY KEY (`m_id`),
   KEY `m_mid` (`m_mid`),
