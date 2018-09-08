@@ -9,20 +9,20 @@
 </tr>
 <tr>
 <td>e_id</td>
-<td>varchar</td>
-<td>36</td>
+<td>int</td>
+<td>10</td>
 <td>e_id(主键)</td>
 </tr>
 <tr>
 <td>e_mid</td>
-<td>varchar</td>
-<td>36</td>
+<td>int</td>
+<td>10</td>
 <td>商家id(外键)</td>
 </tr>
 <tr>
 <td>e_uid</td>
-<td>varchar</td>
-<td>36</td>
+<td>int</td>
+<td>10</td>
 <td>用户id(外键)</td>
 </tr>
 <tr>
@@ -66,12 +66,12 @@
 <pre>
 DROP TABLE IF EXISTS `evaluate`;
 CREATE TABLE `evaluate` (
-  `e_id` varchar(36) COLLATE utf8_bin NOT NULL,
-  `e_mid` varchar(36) COLLATE utf8_bin NOT NULL,
-  `e_uid` varchar(36) COLLATE utf8_bin NOT NULL,
-  `e_allrating` double(8,0) DEFAULT '0',
-  `e_foodrating` double(8,0) DEFAULT '0',
-  `e_sendrating` double(8,0) DEFAULT '0',
+  `e_id` int(10) NOT NULL AUTO_INCREMENT,
+  `e_mid` int(10) NOT NULL,
+  `e_uid` int(10) NOT NULL,
+  `e_allrating` double(18,8) DEFAULT '5.00000000',
+  `e_foodrating` double(18,8) DEFAULT '5.00000000',
+  `e_sendrating` double(18,8) DEFAULT '5.00000000',
   `e_comment` varchar(255) COLLATE utf8_bin DEFAULT '',
   `e_imgurl` varchar(255) COLLATE utf8_bin DEFAULT '',
   `e_createtime` datetime(4) DEFAULT NULL,
