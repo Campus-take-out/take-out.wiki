@@ -9,26 +9,26 @@
 </tr>
 <tr>
 <td>o_id</td>
-<td>varchar</td>
-<td>36</td>
+<td>int</td>
+<td>10</td>
 <td>o_id(主键)</td>
 </tr>
 <tr>
 <td>o_fid</td>
 <td>varchar</td>
-<td>36</td>
+<td>255</td>
 <td>菜品id(数组(键值对key=f_id,value=num(餐具数量))</td>
 </tr>
 <tr>
 <td>o_mid</td>
-<td>varchar</td>
-<td>36</td>
+<td>int</td>
+<td>10</td>
 <td>所属商家id(外键)</td>
 </tr>
 <tr>
 <td>o_uid</td>
-<td>varchar</td>
-<td>36</td>
+<td>int</td>
+<td>10</td>
 <td>用户id(外键)</td>
 </tr>
 <tr>
@@ -96,14 +96,14 @@
 <pre>
 DROP TABLE IF EXISTS `order`;
 CREATE TABLE `order` (
-  `o_id` varchar(36) COLLATE utf8_bin NOT NULL,
+  `o_id` int(10) NOT NULL AUTO_INCREMENT,
   `o_fid` varchar(255) COLLATE utf8_bin DEFAULT '',
-  `o_mid` varchar(36) COLLATE utf8_bin NOT NULL,
-  `o_uid` varchar(36) COLLATE utf8_bin NOT NULL,
+  `o_mid` int(10) NOT NULL,
+  `o_uid` int(10) NOT NULL,
   `o_tel` varchar(25) COLLATE utf8_bin DEFAULT '',
   `o_address` varchar(255) COLLATE utf8_bin DEFAULT '',
   `o_status` tinyint(2) DEFAULT '0',
-  `o_totle` double(25,0) DEFAULT '0',
+  `o_totle` double(18,0) DEFAULT '0',
   `o_sendstatus` tinyint(3) DEFAULT '0',
   `o_createtime` datetime(4) DEFAULT NULL,
   `o_arrivetime` datetime(4) DEFAULT NULL,
