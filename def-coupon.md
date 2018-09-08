@@ -9,8 +9,8 @@
 </tr>
 <tr>
 <td>cp_id</td>
-<td>varchar</td>
-<td>36</td>
+<td>int</td>
+<td>10</td>
 <td>cp_id(主键)</td>
 </tr>
 <tr>
@@ -48,8 +48,8 @@
 <pre>
 DROP TABLE IF EXISTS `coupon`;
 CREATE TABLE `coupon` (
-  `cp_id` varchar(36) COLLATE utf8_bin NOT NULL,
-  `cp_mid` varchar(36) COLLATE utf8_bin NOT NULL DEFAULT '0',
+  `cp_id` int(10) NOT NULL AUTO_INCREMENT,
+  `cp_mid` int(10) NOT NULL DEFAULT '0',
   `cp_num` int(10) DEFAULT '0',
   `cp_content` varchar(255) COLLATE utf8_bin DEFAULT '',
   `cp_begintime` datetime(4) DEFAULT NULL,
@@ -57,9 +57,8 @@ CREATE TABLE `coupon` (
   PRIMARY KEY (`cp_id`),
   KEY `cp_mid` (`cp_mid`),
   CONSTRAINT `cp_mid` FOREIGN KEY (`cp_mid`) REFERENCES `merchant` (`m_id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_bin;</pre>
-
-
+) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8 COLLATE=utf8_bin;
+</pre>
 
 
 
