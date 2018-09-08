@@ -12,7 +12,7 @@
 </tr>
 <tr>
 <td>cp_mid</td>
-<td>string</td>
+<td>int</td>
 <td>所属商家id</td>
 <td>必传</td>
 </tr>
@@ -106,7 +106,7 @@
 </tr>
 <tr>
 <td>cp_id</td>
-<td>string</td>
+<td>int</td>
 <td>优惠券id</td>
 <td>必传</td>
 </tr>
@@ -170,7 +170,7 @@ http://address/Campus take-out/deleteCoupon?cp_id=492330e5-aaa6-4662-aa45-8cb16b
 </tr>
 <tr>
 <td>cp_id</td>
-<td>string</td>
+<td>int</td>
 <td>优惠券id</td>
 <td>必传</td>
 </tr>
@@ -243,7 +243,7 @@ http://address/Campus take-out/deleteCoupon?cp_id=492330e5-aaa6-4662-aa45-8cb16b
 </tr>
 <tr>
 <td>cp_id</td>
-<td>string</td>
+<td>int</td>
 <td>优惠券id</td>
 <td>必传</td>
 </tr>
@@ -273,7 +273,7 @@ http://address/Campus take-out/deleteCoupon?cp_id=492330e5-aaa6-4662-aa45-8cb16b
 </tr>
 <tr>
 <td>cp_mid</td>
-<td>String</td>
+<td>int</td>
 <td>优惠券所属商家id</td>
 <td>必传</td>
 </tr>
@@ -344,7 +344,7 @@ http://address/Campus take-out/deleteCoupon?cp_id=492330e5-aaa6-4662-aa45-8cb16b
 </tr>
 <tr>
 <td>cp_mid</td>
-<td>string</td>
+<td>int</td>
 <td>所属商家id</td>
 <td>必传</td>
 </tr>
@@ -393,7 +393,7 @@ http://address/Campus take-out/getCouponByMID?cp_mid=5c90e806-de0d-4099-b524-0fa
 </tr>
 <tr>
 <td>cp_mid</td>
-<td>varchar</td>
+<td>int<td>
 <td>36</td>
 <td>所属商家(外键)</td>
 </tr>
@@ -462,7 +462,7 @@ http://address/Campus take-out/getCouponByMID?cp_mid=5c90e806-de0d-4099-b524-0fa
 </tr>
 <tr>
 <td>cp_id</td>
-<td>string</td>
+<td>int</td>
 <td>优惠券id</td>
 <td>必传</td>
 </tr>
@@ -511,8 +511,8 @@ http://address/Campus take-out/getCouponByCPID?cp_id=1111
 </tr>
 <tr>
 <td>cp_mid</td>
-<td>varchar</td>
-<td>36</td>
+<td>int</td>
+<td>10</td>
 <td>所属商家(外键)</td>
 </tr>
 <tr>
@@ -611,14 +611,14 @@ http://address/Campus take-out/getAllCoupon</pre>
 </tr>
 <tr>
 <td>cp_id</td>
-<td>varchar</td>
-<td>36</td>
+<td>int</td>
+<td>10</td>
 <td>cp_id(主键)</td>
 </tr>
 <tr>
 <td>cp_mid</td>
-<td>varchar</td>
-<td>36</td>
+<td>int</td>
+<td>10</td>
 <td>所属商家(外键)</td>
 </tr>
 <tr>
