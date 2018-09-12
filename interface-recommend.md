@@ -12,7 +12,7 @@
 </tr>
 <tr>
 <td>r_mid</td>
-<td>string</td>
+<td>int</td>
 <td>商家id</td>
 <td>必传</td>
 </tr>
@@ -113,7 +113,7 @@
 </tr>
 <tr>
 <td>r_mid</td>
-<td>string</td>
+<td>int</td>
 <td>商家id</td>
 <td>必传</td>
 </tr>
@@ -221,7 +221,7 @@
 </tr>
 <tr>
 <td>r_id</td>
-<td>string</td>
+<td>int</td>
 <td>推荐id</td>
 <td>必传</td>
 </tr>
@@ -285,7 +285,7 @@ http://address/Campus take-out/deleteRecommend?r_id=ff19a421-b6b5-47c7-b0af-f05a
 </tr>
 <tr>
 <td>r_id</td>
-<td>string</td>
+<td>int</td>
 <td>推荐id</td>
 <td>必传</td>
 </tr>
@@ -334,7 +334,7 @@ http://address/Campus take-out/getRecommendByRID?r_id=271918cc-8ca4-49ea-9f48-c8
 </tr>
 <tr>
 <td>r_mid</td>
-<td>String</td>
+<td>int</td>
 <td>推荐商家id</td>
 <td>无</td>
 </tr>
@@ -443,13 +443,13 @@ http://address/Campus take-out/getAllRecommend
 </tr>
 <tr>
 <td>r_id</td>
-<td>String</td>
+<td>int</td>
 <td>推荐id</td>
 <td>无</td>
 </tr>
 <tr>
 <td>r_mid</td>
-<td>String</td>
+<td>int</td>
 <td>推荐商家id</td>
 <td>无</td>
 </tr>
